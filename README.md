@@ -1,6 +1,6 @@
-# DJ Desktop - Retro Mac OS Website
+# DJ Desktop - RetroOS Website
 
-A retro Macintosh-style website (System 6/7 era) for sharing DJ news and music. Built with plain HTML, CSS, and vanilla JavaScript.
+A retro-style website (System 6/7 era) for sharing DJ news and music. Built with plain HTML, CSS, and vanilla JavaScript.
 
 ## Quick Start
 
