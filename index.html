@@ -38,7 +38,16 @@
             </div>
         </div>
         <div class="menu-right">
-            <span id="menu-clock">12:00 PM</span>
+            <div class="menu-player" id="menu-player">
+                <div class="menu-player-visual" aria-hidden="true">
+                    <pre class="menu-player-meter" id="menu-meter">[          ]</pre>
+                </div>
+                <div class="menu-player-controls">
+                    <button class="menu-player-btn" id="menu-play" aria-label="Play mix1">Play</button>
+                    <span class="menu-player-title">mix1</span>
+                </div>
+                <audio id="menu-audio" src="music/mix1.mp3" preload="none"></audio>
+            </div>
         </div>
     </div>
 

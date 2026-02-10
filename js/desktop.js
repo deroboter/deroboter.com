@@ -9,27 +9,11 @@
     let activeMenu = null;
 
     function init() {
-        initClock();
         initMenuBar();
+        initMiniPlayer();
         initNavigation();
         initAboutDialog();
         navigateTo('home');
-    }
-
-    // Clock
-    function initClock() {
-        function update() {
-            const el = document.getElementById('menu-clock');
-            if (!el) return;
-            const now = new Date();
-            let h = now.getHours();
-            const m = now.getMinutes().toString().padStart(2, '0');
-            const ampm = h >= 12 ? 'PM' : 'AM';
-            h = h % 12 || 12;
-            el.textContent = `${h}:${m} ${ampm}`;
-        }
-        update();
-        setInterval(update, 60000);
     }
 
     // Menu Bar
@@ -256,6 +240,81 @@
         const d = document.createElement('div');
         d.textContent = s;
         return d.innerHTML;
+    }
+
+    // Mini Player (menu bar)
+    function initMiniPlayer() {
+        const audio = document.getElementById('menu-audio');
+        const btn = document.getElementById('menu-play');
+        const meter = document.getElementById('menu-meter');
+        if (!audio || !btn || !meter) return;
+
+        audio.preload = 'metadata';
+        audio.load();
+
+        let ctx = null;
+        let analyser = null;
+        let data = null;
+        let raf = null;
+
+        function ensureAudioGraph() {
+            if (ctx || !window.AudioContext && !window.webkitAudioContext) return;
+            try {
+                ctx = new (window.AudioContext || window.webkitAudioContext)();
+                analyser = ctx.createAnalyser();
+                analyser.fftSize = 256;
+                data = new Uint8Array(analyser.frequencyBinCount);
+                const source = ctx.createMediaElementSource(audio);
+                source.connect(analyser);
+                analyser.connect(ctx.destination);
+            } catch (err) {
+                ctx = null;
+                analyser = null;
+                data = null;
+            }
+        }
+
+        function renderMeter() {
+            if (!analyser || !data) return;
+            analyser.getByteFrequencyData(data);
+            let sum = 0;
+            for (let i = 0; i < data.length; i++) sum += data[i];
+            const avg = sum / data.length;
+            const bars = Math.max(0, Math.min(10, Math.round((avg / 255) * 10)));
+            const barStr = '|'.repeat(bars).padEnd(10, ' ');
+            meter.textContent = `[${barStr}]`;
+            raf = requestAnimationFrame(renderMeter);
+        }
+
+        function stopMeter() {
+            if (raf) cancelAnimationFrame(raf);
+            raf = null;
+            meter.textContent = '[          ]';
+        }
+
+        btn.addEventListener('click', async () => {
+            ensureAudioGraph();
+            if (audio.paused) {
+                if (ctx?.state === 'suspended') await ctx.resume();
+                try {
+                    await audio.play();
+                } catch (err) {
+                    // Playback failed (likely blocked). Leave button as Play.
+                    return;
+                }
+                btn.textContent = 'Pause';
+                renderMeter();
+            } else {
+                audio.pause();
+                btn.textContent = 'Play';
+                stopMeter();
+            }
+        });
+
+        audio.addEventListener('ended', () => {
+            btn.textContent = 'Play';
+            stopMeter();
+        });
     }
 
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);

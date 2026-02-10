@@ -107,7 +107,7 @@ window.SITE_CONTENT = {
     {
       "title": "Boiler Room x III Points Festival Miami",
       "type": "Live Set (2019)",
-      "link_url": "https://soundcloud.com/deroboter/deroboter-boiler-room-x-iii-points-festival-miami-day-3",
+      "link_url": "https://www.youtube.com/watch?v=DZ7Cff0EjxQ",
       "description": "Boiler Room debut. Day 3 of III Points Festival."
     },
     {
