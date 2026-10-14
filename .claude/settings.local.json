@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "Bash(open:*)",
-      "WebSearch",
-      "Bash(python3:*)"
-    ]
-  }
-}
