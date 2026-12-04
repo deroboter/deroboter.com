@@ -1,163 +1,19 @@
-# DJ Desktop - RetroOS Website
+# DEROBOTER desktop
 
-A retro-style website (System 6/7 era) for sharing DJ news and music. Built with plain HTML, CSS, and vanilla JavaScript.
+A static, 1-bit early Macintosh inspired desktop for DEROBOTER. It uses plain HTML, CSS, and JavaScript, with no build step or external dependencies. Artist copy and links are maintained in `js/content-data.js`.
 
-## Quick Start
+## Run locally
 
-1. Open `index.html` in any modern browser
-2. No build step or server required
+Open `index.html`, or serve the directory with `python3 -m http.server 8000` and visit `http://localhost:8000/`.
 
-## Project Structure
+## Desktop controls
 
-```
-/
-├── index.html              # Main HTML file
-├── css/
-│   └── styles.css          # All styles (monochrome Mac aesthetic)
-├── js/
-│   ├── desktop.js          # Window manager, menus, drag/drop
-│   └── content.js          # Loads and renders content.json
-├── content/
-│   └── content.json        # All editable content
-└── assets/
-    └── icons/              # Custom icons (optional)
-```
+Double-click an icon to open its window on desktop. On touch screens or with a keyboard, tap once or press Enter. Drag a window by its striped title bar, click it to bring it forward, and use its square close box to close it. The File menu also opens every section. The menu-bar player plays `music/mix1.mp3` when pressed.
 
-## How to Edit Content
+The desktop gains a subtle infection after idle time or several window opens. An occasional, dismissible system alert offers **Quarantine** or **Transmit** to the *Cybernetic Mind Virus* album. Use **Special > Infect** or **Special > Disinfect** to control the effect. Reduced-motion settings keep the infection static.
 
-All content is stored in **`content/content.json`**. Edit this file to update your site.
+## Hidden terminal mode
 
-### DJ Info
-```json
-"dj": {
-  "name": "YOUR NAME",
-  "tagline": "Your tagline here"
-}
-```
+Type `cmv`, enter the Konami code (↑ ↑ ↓ ↓ ← → ← → B A), or tap/click the Trash icon three times quickly. Type `mac`, press Escape or the visible **[EXIT]** button, or choose **Special > Restart** to return to the Macintosh desktop.
 
-### Welcome Message
-```json
-"welcome": {
-  "title": "Welcome to my Desktop",
-  "message": "Your welcome message..."
-}
-```
-
-### News
-Add news items to the `news` array:
-```json
-"news": [
-  {
-    "title": "Article Title",
-    "date": "January 15, 2024",
-    "body": "The news content..."
-  }
-]
-```
-
-### Music & Mixes
-Add tracks/releases to `music` or `mixes` arrays:
-```json
-"music": [
-  {
-    "title": "Track Name",
-    "type": "EP",                    // EP, Single, Track, Album, etc.
-    "audio_url": "https://...",      // Direct audio file URL (plays in Now Playing)
-    "embed_url": "https://...",      // SoundCloud/Mixcloud embed URL (opens in Player window)
-    "download_url": "https://...",   // Optional download link
-    "link_url": "https://..."        // Optional external link
-  }
-]
-```
-
-**Audio Options:**
-- `audio_url`: Direct MP3/audio file - plays in the "Now Playing" mini player
-- `embed_url`: SoundCloud/Mixcloud embed - opens in a separate Player window
-- You can include both for flexibility
-
-### Shows
-Add upcoming shows to the `shows` array:
-```json
-"shows": [
-  {
-    "date": "Feb 15, 2024",
-    "venue": "Club Name",
-    "city": "Berlin, DE",
-    "ticket_url": "https://..."   // Set to null if no tickets yet
-  }
-]
-```
-
-### Press Kit
-```json
-"presskit": {
-  "bio": "Your full biography...",
-  "highlights": [
-    "Achievement 1",
-    "Achievement 2"
-  ],
-  "downloads": [
-    {
-      "label": "Press Photos",
-      "url": "https://..."
-    }
-  ]
-}
-```
-
-### Contact
-```json
-"contact": {
-  "email": "you@example.com",
-  "links": [
-    {
-      "platform": "Instagram",
-      "label": "@yourhandle",
-      "url": "https://instagram.com/yourhandle"
-    }
-  ]
-}
-```
-
-## Customization
-
-### Styling
-Edit `css/styles.css` to customize:
-- Colors (currently monochrome black/white/gray)
-- Fonts (uses Geneva/Verdana/Tahoma)
-- Window sizes
-- Desktop background pattern
-
-### Icons
-Icons are inline SVGs in `index.html`. You can:
-1. Edit the SVG paths directly
-2. Replace with your own SVG files in `assets/icons/`
-3. Use PNG images (32x32px recommended)
-
-### Menu Bar
-Edit the menu structure in `index.html` to add/remove menu items.
-
-### Window Behavior
-Edit `js/desktop.js` to customize:
-- Default window sizes (in `getWindowConfig()`)
-- Initial window positions
-- Keyboard shortcuts
-
-## Features
-
-- **Desktop Icons**: Click to select, double-click to open
-- **Windows**: Draggable, resizable, with close/minimize buttons
-- **Menu Bar**: File, View, Special menus with working actions
-- **Live Clock**: Updates every minute
-- **Audio Player**: Built-in "Now Playing" mini player
-- **Embed Support**: SoundCloud/Mixcloud embeds in Player window
-- **Keyboard Support**: ESC closes windows, Enter opens selected icon
-- **Accessible**: Supports reduced-motion preferences
-
-## Browser Support
-
-Works in all modern browsers (Chrome, Firefox, Safari, Edge). No IE11 support.
-
-## License
-
-MIT License - feel free to use and modify.
+Add `?terminal` to the URL to open the full-screen text interface, or `?infected` to preview the infected desktop. The terminal uses the same site content as the desktop, displayed as text instead of windows.

@@ -1,118 +1,47 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DEROBOTER</title>
-    <link rel="stylesheet" href="css/styles.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="DEROBOTER is an electronic producer from Miami, Florida—home of bass music, freestyle, and the Schematic sound.">
+<meta property="og:title" content="DEROBOTER — Miami Electro // Machine Funk // IDM">
+<meta property="og:description" content="DEROBOTER is an electronic producer from Miami, Florida—home of bass music, freestyle, and the Schematic sound.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://deroboter.com/">
+<meta name="twitter:card" content="summary">
+<title>DEROBOTER — Miami Electro // Machine Funk // IDM</title>
+<link rel="icon" href="img/robot.svg" type="image/svg+xml"><link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <!-- Menu Bar -->
-    <div id="menu-bar">
-        <div class="menu-left">
-            <div class="menu-item" data-menu="robot">
-                <span class="robot-logo">[¤]</span>
-                <div class="dropdown">
-                    <div class="menu-option" data-action="about">About DEROBOTER...</div>
-                </div>
-            </div>
-            <div class="menu-item" data-menu="file">
-                File
-                <div class="dropdown">
-                    <div class="menu-option" data-action="nav" data-target="home">Home</div>
-                    <div class="menu-divider"></div>
-                    <div class="menu-option" data-action="nav" data-target="news">News</div>
-                    <div class="menu-option" data-action="nav" data-target="music">Music</div>
-                    <div class="menu-option" data-action="nav" data-target="mixes">Mixes</div>
-                    <div class="menu-option" data-action="nav" data-target="shows">Shows</div>
-                    <div class="menu-divider"></div>
-                    <div class="menu-option" data-action="nav" data-target="presskit">Press Kit</div>
-                    <div class="menu-option" data-action="nav" data-target="contact">Contact</div>
-                </div>
-            </div>
-            <div class="menu-item" data-menu="special">
-                Special
-                <div class="dropdown">
-                    <div class="menu-option" data-action="restart">Restart</div>
-                </div>
-            </div>
-        </div>
-        <div class="menu-right">
-            <div class="menu-player" id="menu-player">
-                <div class="menu-player-visual" aria-hidden="true">
-                    <pre class="menu-player-meter" id="menu-meter">[          ]</pre>
-                </div>
-                <div class="menu-player-controls">
-                    <button class="menu-player-btn" id="menu-play" aria-label="Play mix1">Play</button>
-                    <span class="menu-player-title">mix1</span>
-                </div>
-                <audio id="menu-audio" src="music/mix1.mp3" preload="none"></audio>
-            </div>
-        </div>
-    </div>
-
-    <!-- Main Window -->
-    <div id="main-window">
-        <div class="window-title-bar">
-            <div class="window-controls">
-                <button class="window-button"></button>
-            </div>
-            <span class="window-title">DEROBOTER</span>
-        </div>
-        <div class="window-body">
-            <!-- Icon Sidebar -->
-            <div id="sidebar">
-                <div class="nav-icon selected" data-section="home" tabindex="0">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><rect x="6" y="6" width="12" height="8"/><line x1="9" y1="17" x2="15" y2="17"/></svg>
-                    <span>Home</span>
-                </div>
-                <div class="nav-icon" data-section="news" tabindex="0">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="1"/><line x1="5" y1="8" x2="12" y2="8"/><line x1="5" y1="12" x2="19" y2="12"/><line x1="5" y1="16" x2="19" y2="16"/></svg>
-                    <span>News</span>
-                </div>
-                <div class="nav-icon" data-section="music" tabindex="0">
-                    <svg viewBox="0 0 24 24"><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><line x1="9" y1="18" x2="9" y2="5"/><line x1="21" y1="16" x2="21" y2="3"/><path d="M9 5 L21 3"/></svg>
-                    <span>Music</span>
-                </div>
-                <div class="nav-icon" data-section="mixes" tabindex="0">
-                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6" stroke-dasharray="2 2"/></svg>
-                    <span>Mixes</span>
-                </div>
-                <div class="nav-icon" data-section="shows" tabindex="0">
-                    <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="1"/><line x1="3" y1="10" x2="21" y2="10"/><line x1="9" y1="4" x2="9" y2="10"/><line x1="15" y1="4" x2="15" y2="10"/></svg>
-                    <span>Shows</span>
-                </div>
-                <div class="nav-icon" data-section="presskit" tabindex="0">
-                    <svg viewBox="0 0 24 24"><path d="M6 2 L6 22 L18 22 L18 7 L13 2 Z"/><path d="M13 2 L13 7 L18 7"/></svg>
-                    <span>Press</span>
-                </div>
-                <div class="nav-icon" data-section="contact" tabindex="0">
-                    <svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="M2 5 L12 13 L22 5"/></svg>
-                    <span>Contact</span>
-                </div>
-            </div>
-            <!-- Content Area -->
-            <div id="content"></div>
-        </div>
-    </div>
-
-    <!-- About Dialog -->
-    <div id="about-dialog" class="dialog" style="display: none;">
-        <div class="dialog-box">
-            <div class="dialog-header">
-                <span>About DEROBOTER</span>
-                <button class="dialog-close">&times;</button>
-            </div>
-            <div class="dialog-body">
-                <svg viewBox="0 0 24 24" style="width:48px;height:48px;margin-bottom:12px;stroke:currentColor;fill:none;stroke-width:1.5;"><rect x="4" y="4" width="16" height="12" rx="1"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/><circle cx="8" cy="10" r="1" fill="currentColor"/><circle cx="16" cy="10" r="1" fill="currentColor"/></svg>
-                <h2>DEROBOTER</h2>
-                <p style="font-size:10px;margin:4px 0 12px;">Miami, FL // v1.0</p>
-                <p>Electro. IDM. Machine Funk.</p>
-            </div>
-        </div>
-    </div>
-
-    <script src="js/content-data.js"></script>
-    <script src="js/desktop.js"></script>
-</body>
-</html>
+<svg class="svg-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="robot" viewBox="0 0 32 32"><path d="M15 1h2v4h-2zM8 6h16v2h3v3h2v15h-3v3H6v-3H3V11h2V8h3zM7 10v15h18V10zM10 14h4v4h-4zm8 0h4v4h-4zm-6 7h8v2h-8z" fill="currentColor"/></symbol>
+<symbol id="home" viewBox="0 0 32 32"><path d="M3 6h26v21H3zM5 8v17h22V8zM8 11h16v10H8zm3 2v6h10v-6zM13 27h6v3h-6z" fill="currentColor"/></symbol>
+<symbol id="news" viewBox="0 0 32 32"><path d="M5 3h22v26H5zm2 2v22h18V5zm2 3h6v7H9zm8 0h6v2h-6zm0 4h6v2h-6zm-8 6h14v2H9zm0 4h14v2H9z" fill="currentColor"/></symbol>
+<symbol id="music" viewBox="0 0 32 32"><path d="M12 5l16-3v19h-2V8l-12 3v15h-2zM4 24h10v3H4zM18 19h10v3H18zM4 27h7v2H4zm14-5h7v2h-7z" fill="currentColor"/></symbol>
+<symbol id="mixes" viewBox="0 0 32 32"><path d="M16 2C8 2 2 8 2 16s6 14 14 14 14-6 14-14S24 2 16 2zm0 3c6 0 11 5 11 11s-5 11-11 11S5 22 5 16 10 5 16 5zm-2 6h4v4h-4zm-3 5h10v2H11zm3 3h4v2h-4z" fill="currentColor"/></symbol>
+<symbol id="shows" viewBox="0 0 32 32"><path d="M3 5h26v24H3zm2 5v17h22V10zM9 2h3v11H9zm11 0h3v11h-3zM8 16h5v4H8zm8 0h5v4h-5zM8 22h5v3H8zm8 0h5v3h-5z" fill="currentColor"/></symbol>
+<symbol id="press" viewBox="0 0 32 32"><path d="M6 2h14l7 7v21H6zm2 2v24h17V11h-7V4zm12 0v5h5zM11 14h11v2H11zm0 5h11v2H11zm0 5h8v2h-8z" fill="currentColor"/></symbol>
+<symbol id="contact" viewBox="0 0 32 32"><path d="M2 7h28v19H2zm3 3v13h22V10l-11 9zm3-1l8 7 8-7z" fill="currentColor"/></symbol>
+<symbol id="trash" viewBox="0 0 32 32"><path d="M9 3h14v3h5v3H4V6h5zm-2 8h18l-2 18H9zm3 2l1 13h9l1-13zM13 15h2v9h-2zm4 0h2v9h-2z" fill="currentColor"/></symbol>
+<symbol id="virus" viewBox="0 0 32 32"><path d="M14 1h4v5h-4zM4 7l3-3 4 4-3 3zm21-3 3 3-4 4-3-3zM1 14h5v4H1zm25 0h5v4h-5zM4 25l4-4 3 3-4 4zm20-4 4 4-3 3-4-4zM14 26h4v5h-4zM10 9h12v3h3v10h-3v3H10v-3H7V12h3zm1 6h3v3h-3zm7 0h3v3h-3z" fill="currentColor"/></symbol>
+</svg>
+<header class="menu-bar" id="menu-bar"><nav class="menu-list" aria-label="Desktop menu">
+<div class="menu-group"><button class="menu-trigger logo-trigger" type="button" aria-label="Deroboter menu" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#robot"/></svg></button><div class="menu-popup" role="menu"><button type="button" role="menuitem" data-open="home">About DEROBOTER</button></div></div>
+<div class="menu-group"><button class="menu-trigger" type="button" aria-haspopup="menu" aria-expanded="false">File</button><div class="menu-popup" role="menu"><button type="button" role="menuitem" data-open="home">About</button><button type="button" role="menuitem" data-open="news">News</button><button type="button" role="menuitem" data-open="music">Music</button><button type="button" role="menuitem" data-open="mixes">Mixes</button><button type="button" role="menuitem" data-open="shows">Shows</button><button type="button" role="menuitem" data-open="presskit">Press Kit</button><button type="button" role="menuitem" data-open="contact">Contact</button></div></div>
+<div class="menu-group"><button class="menu-trigger" type="button" aria-haspopup="menu" aria-expanded="false">View</button><div class="menu-popup" role="menu"><button type="button" role="menuitem" data-action="front">Bring Window Front</button><button type="button" role="menuitem" data-action="close">Close Front Window</button></div></div>
+<div class="menu-group"><button class="menu-trigger" type="button" aria-haspopup="menu" aria-expanded="false">Special</button><div class="menu-popup" role="menu"><button type="button" role="menuitem" data-action="infect">Infect</button><button type="button" role="menuitem" data-action="disinfect">Disinfect</button><button type="button" role="menuitem" data-action="restart">Restart</button></div></div>
+</nav><div class="mini-player"><span class="player-meter" id="menu-meter" aria-hidden="true">▮▯▯▯▯</span><span class="player-label" id="player-label">MIX1</span><button id="menu-play" type="button" aria-label="Play mix1">▶</button><audio id="menu-audio" src="music/mix1.mp3" preload="none"></audio></div></header>
+<main class="desktop" id="desktop"><div class="desktop-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><use href="#robot"/></svg><span>DEROBOTER</span><small>MACHINE FUNK / 01</small></div><div class="pixel-creep" aria-hidden="true"></div>
+<nav class="desktop-icons" aria-label="Desktop icons">
+<button class="desktop-icon" type="button" data-section="home" aria-label="Open About"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#home"/></svg><span>About</span></button>
+<button class="desktop-icon" type="button" data-section="news" aria-label="Open News"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#news"/></svg><span>News</span></button>
+<button class="desktop-icon" type="button" data-section="music" aria-label="Open Music"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#music"/></svg><span>Music</span></button>
+<button class="desktop-icon" type="button" data-section="mixes" aria-label="Open Mixes"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#mixes"/></svg><span>Mixes</span></button>
+<button class="desktop-icon" type="button" data-section="shows" aria-label="Open Shows"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#shows"/></svg><span>Shows</span></button>
+<button class="desktop-icon" type="button" data-section="presskit" aria-label="Open Press Kit"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#press"/></svg><span>Press</span></button>
+<button class="desktop-icon" type="button" data-section="contact" aria-label="Open Contact"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#contact"/></svg><span>Contact</span></button>
+<button class="desktop-icon trash-icon" type="button" data-trash aria-label="Trash; tap three times for secret mode"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#trash"/></svg><span>Trash</span></button>
+</nav><div class="windows" id="windows"></div><div class="desktop-status" aria-hidden="true"><span>SYS 06 / CMV</span><span class="status-bars">▮▯▮▯▮▯▮▯</span></div></main>
+<aside class="virus-alert" id="virus-alert" role="alertdialog" aria-labelledby="alert-title" aria-describedby="alert-message" hidden><div class="alert-title">System Error <button type="button" id="alert-close" aria-label="Dismiss alert">×</button></div><div class="alert-content"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#virus"/></svg><div><strong id="alert-title">CYBERNETIC MIND VIRUS DETECTED</strong><p id="alert-message">Desktop transmission available.</p></div></div><div class="alert-actions"><button type="button" id="quarantine">Quarantine</button><a id="transmit" href="#" target="_blank" rel="noopener">Transmit ↗</a></div></aside>
+<section class="terminal-screen" id="terminal-screen" aria-label="DEROBOTER terminal" hidden><div class="terminal-header">DEROBOTER / SYSTEM 06 <span>PHOSPHOR MONITOR</span></div><div class="terminal-history" id="terminal-history" role="log" aria-live="polite" aria-relevant="additions text"><div>incoming transmission // cybernetic mind virus</div><div>type `help` for commands.</div></div><form class="terminal-form" id="terminal-form"><label for="terminal-input">deroboter&gt;</label><input id="terminal-input" type="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Terminal command"><span class="terminal-cursor" aria-hidden="true">█</span></form><button class="terminal-exit" id="terminal-exit" type="button">[EXIT]</button></section><span class="visually-hidden" id="mode-status" aria-live="polite"></span>
+<noscript><div class="noscript-fallback"><h1>DEROBOTER</h1><p>Miami Electro // Machine Funk // IDM</p><p>DEROBOTER is an electronic producer from Miami, Florida—home of bass music, freestyle, and the Schematic sound. Since 2016, the project has released forward-thinking electro on Omnidisc, Schematic Music Company, and Kraftjerkz, becoming a fixture in the city's experimental electronic underground.</p><p>The sound sits at the intersection of classic Detroit electro, Miami bass, and industrial electronics. Kraftwerkian precision meets swamp-circuit chaos. Music for machines, by machines.</p><p>As a member of Everglades Computer Club, DEROBOTER explores live coding, modular synthesis, and collaborative hardware experiments alongside fellow travelers Lenny Foret, JMPX, and johnnyC.</p><p>Boiler Room debut at III Points Festival 2019. Featured on Danny Daze's ::BLUE:: album. Regular contributor to Kraftjerkz's Machine Funk Is Our Game compilation series.</p><p><a href="https://deroboter.bandcamp.com">Bandcamp</a> · <a href="https://soundcloud.com/deroboter">SoundCloud</a> · <a href="https://instagram.com/deroboter">Instagram</a> · <a href="https://music.apple.com/us/artist/deroboter/930121321">Apple Music</a> · <a href="https://x.com/deroboter">Twitter</a> · <a href="https://www.facebook.com/thederoboter/">Facebook</a> · <a href="mailto:smoothy@deroboter.com">smoothy@deroboter.com</a></p></div></noscript>
+<script src="js/content-data.js"></script><script src="js/render-content.js"></script><script src="js/desktop.js"></script>
+</body></html>
