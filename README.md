@@ -14,6 +14,6 @@ The desktop gains a subtle infection after idle time or several window opens. An
 
 ## Hidden terminal mode
 
-Type `cmv`, enter the Konami code (↑ ↑ ↓ ↓ ← → ← → B A), or tap/click the Trash icon three times quickly. Type `mac`, press the visible **[EXIT]** button, or choose **Special > Restart** to return to the Macintosh desktop.
+Type `cmv`, enter the Konami code (↑ ↑ ↓ ↓ ← → ← → B A), or tap/click the Trash icon three times quickly. Type `mac`, press Escape or the visible **[EXIT]** button, or choose **Special > Restart** to return to the Macintosh desktop.
 
-Add `?terminal` to the URL to preview the phosphor terminal theme, or `?infected` to preview the infected desktop. Both modes reuse the same content and windows.
+Add `?terminal` to the URL to open the full-screen text interface, or `?infected` to preview the infected desktop. The terminal uses the same site content as the desktop, displayed as text instead of windows.

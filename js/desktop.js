@@ -138,6 +138,8 @@
   function restart() {
     terminal(false);
     disinfect();
+    cleaned = false;
+    scheduleIdle();
     windows.replaceChildren();
     openCount = 0;
     const url = new URL(location.href);
