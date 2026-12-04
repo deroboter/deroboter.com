@@ -17,6 +17,7 @@ body.terminal{--ink:#33ff33;--paper:#080d08;--field:#050805;--shade:#184a18;font
 .title-bar .close-box:hover::before{background:var(--ink)}
 @media(max-width:700px){.mac-link,.alert-actions a,.alert-actions button{min-height:44px}}
 .window-scroll:focus-visible{outline:3px solid var(--ink);outline-offset:-3px}
+@media(min-width:701px){.window[data-window="home"]{height:min(var(--height),calc(100vh - 170px))}}
 
 /* One-pixel desktop dither and the classic title's white cutout. */
 .desktop,body.infected .desktop{background-color:#bdbdbd;background-image:repeating-conic-gradient(#888 0 25%,#ddd 0 50%);background-size:2px 2px;background-position:0 0}
@@ -68,11 +69,10 @@ body.terminal .terminal-exit:focus-visible,body.terminal .terminal-screen a:focu
   .title-bar{height:44px}
   .title-bar .close-box{width:44px;height:44px;top:0;left:0;display:grid;place-items:center}
   .title-bar .close-box::before{margin:0}
-  .scroll-rail{width:44px}
-  .scroll-rail button{height:44px}
-  .scroll-thumb{display:none}
+  .title-bar .close-box{box-shadow:none}
+  .scroll-rail{display:none}
   .window-footer{height:44px}
-  .window-footer button{width:44px;height:43px}
+  .window-footer button{display:none}
   .window-footer .grow-box{display:none}
   .terminal-header span{display:none}
 }

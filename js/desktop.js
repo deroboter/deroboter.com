@@ -132,7 +132,7 @@
     document.body.classList.toggle('terminal', on);
     terminalScreen.hidden = !on;
     modeStatus.textContent = on ? 'Terminal mode active. Type help for commands.' : 'Mac desktop mode active.';
-    if (on) terminalInput.focus();
+    if (on) { terminalInput.focus(); terminalInput.value = ''; }
     else { if (terminalOpener?.isConnected) terminalOpener.focus(); scheduleIdle(); }
   }
   function restart() {
@@ -345,11 +345,11 @@
     if (event.target.matches('input,textarea,[contenteditable="true"]')) return;
     const key = event.key.length === 1 ? event.key.toLowerCase() : event.key;
     typing = (typing + (key.length === 1 ? key : '')).slice(-3);
-    if (typing === 'cmv') { terminal(true); typing = ''; }
+    if (typing === 'cmv') { event.preventDefault(); terminal(true); typing = ''; }
     if (typing === 'mac') { terminal(false); typing = ''; }
     recentKeys.push(key);
     if (recentKeys.length > konami.length) recentKeys.shift();
-    if (recentKeys.length === konami.length && recentKeys.every((entry, index) => entry === konami[index])) { terminal(true); recentKeys.length = 0; }
+    if (recentKeys.length === konami.length && recentKeys.every((entry, index) => entry === konami[index])) { event.preventDefault(); terminal(true); recentKeys.length = 0; }
   });
 
   const audio = document.getElementById('menu-audio');
