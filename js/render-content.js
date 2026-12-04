@@ -10,7 +10,7 @@
   const heading = label => `<div class="section-kicker">${escapeHtml(label)}</div>`;
 
   function home() {
-    const links = data.contact.links.slice(0, 4).map(link => external(link.url, link.label, 'mac-link')).join('');
+    const links = data.contact.links.map(link => external(link.url, link.platform, 'mac-link')).join('');
     return `<div class="home-content"><div class="home-hero"><svg viewBox="0 0 32 32" aria-hidden="true"><use href="#robot"/></svg><div><h1>${escapeHtml(data.dj.name)}</h1><span>01 / ARTIST FILE</span></div></div><p class="tagline">${escapeHtml(data.dj.tagline)}</p><div class="bio">${paragraphs(data.welcome.bio)}</div><div class="home-links">${links}</div></div>`;
   }
 
