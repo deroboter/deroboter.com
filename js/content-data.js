@@ -72,10 +72,22 @@ window.SITE_CONTENT = {
       "description": "10 tracks on Schematic Music Company. Mastered by H. Evans, artwork by nicolasrossiusisnotevil."
     },
     {
+      "title": "Zehn",
+      "type": "Album (2020)",
+      "link_url": "https://deroboter.bandcamp.com/album/zehn",
+      "description": "3 tracks self-released on Bandcamp: S=X, Zehn, Panoramicselfies. Art by Domingo Castillo, mastered by LLA."
+    },
+    {
       "title": "Double Agent [OMD007]",
       "type": "EP (2016)",
       "link_url": "https://omnidisc.bandcamp.com/album/double-agent-omd007",
       "description": "3 tracks on Omnidisc. Featuring LCO. Produced by the Smooth Operator."
+    },
+    {
+      "title": "Mr. Tron - Final Day (Deroboter)",
+      "type": "Single (2025)",
+      "link_url": "https://www.youtube.com/watch?v=7t6_TI0hh7c",
+      "description": "Deroboter version of Mr. Tron's \"Final Day\" on Alchemista Records. Co-written by Javier Torres and Nicolas Troncoso."
     },
     {
       "title": "Machine Funk Vol. 7 (w/ Alonzo)",
@@ -104,6 +116,30 @@ window.SITE_CONTENT = {
   ],
 
   "mixes": [
+    {
+      "title": "On the Record - FT Deroboter - 2025-11-24",
+      "type": "Radio · Jolt Radio (2025)",
+      "link_url": "https://www.youtube.com/watch?v=9JbB4ZroSDQ",
+      "description": "Jolt Radio set from Miami, recorded November 24, 2025. Uploaded December 5, 2025."
+    },
+    {
+      "title": "Deroboter | MCR DJ Set (7/1/23) | Season 2",
+      "type": "Radio · Miami Community Radio (2023)",
+      "link_url": "https://www.youtube.com/watch?v=Q01p0smbji0",
+      "description": "Miami Community Radio DJ set, Season 2. Uploaded July 11, 2023."
+    },
+    {
+      "title": "Deroboter | MCR DJ Set (6/3/23) | Season 2",
+      "type": "Radio · Miami Community Radio (2023)",
+      "link_url": "https://www.youtube.com/watch?v=xSf7UksOxJc",
+      "description": "Miami Community Radio DJ set, Season 2. Uploaded June 13, 2023."
+    },
+    {
+      "title": "Sonic Symmetry with Roiju featuring Deroboter MCR DJ Set (5/14/22)",
+      "type": "Radio · Miami Community Radio (2022)",
+      "link_url": "https://www.youtube.com/watch?v=XroLEN94Pww",
+      "description": "Guest set on the launch of Roiju's \"Sonic Symmetry\" show. Uploaded May 17, 2022."
+    },
     {
       "title": "Boiler Room x III Points Festival Miami",
       "type": "Live Set (2019)",

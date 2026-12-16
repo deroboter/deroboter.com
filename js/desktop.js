@@ -29,7 +29,7 @@
   let terminalOpener = null;
 
   const konami = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
-  const virusUrl = window.SITE_CONTENT.music.find(item => item.title === 'Cybernetic Mind Virus')?.link_url || 'https://schematicmusiccompany.bandcamp.com/album/cybernetic-mind-virus';
+  const virusUrl = 'https://deroboter.bandcamp.com/';
   document.getElementById('transmit').href = virusUrl;
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const scrollBehavior = () => reducedMotion.matches ? 'auto' : 'smooth';
