@@ -60,8 +60,8 @@ window.SITE_CONTENT = {
 
   "music": [
     {
-      "title": "Danny Daze - Drowning Again (ft. Deroboter)",
-      "type": "Single (2023)",
+      "title": "Danny Daze - Drowning Again (feat. Deroboter)",
+      "type": "Feature · ::BLUE:: OMD115 (2023)",
       "link_url": "https://omnidisc.bandcamp.com/album/blue-omd115",
       "description": "From ::BLUE:: on Omnidisc. 5:20 of Miami electro at 123 BPM."
     },
@@ -84,32 +84,32 @@ window.SITE_CONTENT = {
       "description": "3 tracks on Omnidisc. Featuring LCO. Produced by the Smooth Operator."
     },
     {
-      "title": "Mr. Tron - Final Day (Deroboter)",
-      "type": "Single (2025)",
-      "link_url": "https://www.youtube.com/watch?v=7t6_TI0hh7c",
-      "description": "Deroboter version of Mr. Tron's \"Final Day\" on Alchemista Records. Co-written by Javier Torres and Nicolas Troncoso."
+      "title": "Mr. Tron - Final Day (Deroboter Remix)",
+      "type": "Remix · Alchemista Records (2025)",
+      "link_url": "https://alchemistarecords.bandcamp.com/track/ar024-mr-tron-final-day-deroboter-remix",
+      "description": "Deroboter remix of Mr. Tron's \"Final Day\" from AR024 Final Day + Remixes on Alchemista Records."
     },
     {
-      "title": "Machine Funk Vol. 7 (w/ Alonzo)",
-      "type": "Compilation (2024)",
-      "link_url": "https://kraftjerkz.bandcamp.com/album/machine-funk-is-our-game-volume-7",
-      "description": "\"Grab The Feet\"—overdriven Miami bass on Kraftjerkz."
+      "title": "ALONZO & Deroboter - Grab The Feet",
+      "type": "Compilation · Kraftjerkz (2024)",
+      "link_url": "https://kraftjerkz.bandcamp.com/track/alonzo-deroboter-grab-the-feet",
+      "description": "From Machine Funk Is Our Game Volume 7 on Kraftjerkz. Overdriven Miami bass."
     },
     {
-      "title": "Machine Funk Vol. 6",
-      "type": "Compilation (2023)",
-      "link_url": "https://kraftjerkz.bandcamp.com/album/machine-funk-is-our-game-volume-6",
-      "description": "America's east coast electro institution."
+      "title": "Deroboter - Moving Around",
+      "type": "Compilation · Kraftjerkz (2023)",
+      "link_url": "https://kraftjerkz.bandcamp.com/track/deroboter-moving-around",
+      "description": "From Machine Funk Is Our Game Volume 6 on Kraftjerkz."
     },
     {
       "title": "Immortal Cybernetic Space God",
-      "type": "ECC Album (2022)",
+      "type": "Everglades Computer Club · group with Deroboter (2022)",
       "link_url": "https://schematicmusiccompany.bandcamp.com/album/immortal-cybernetic-space-god",
-      "description": "Everglades Computer Club on Schematic. A journey west of the urban development boundary."
+      "description": "Everglades Computer Club, the group with Deroboter as a member, on Schematic. A journey west of the urban development boundary."
     },
     {
       "title": "Pure Tropical Illuminati",
-      "type": "ECC Album (2025)",
+      "type": "Everglades Computer Club · group with Deroboter (2025)",
       "link_url": "https://schematicmusiccompany.bandcamp.com/album/pure-tropical-illuminati",
       "description": "Everglades Computer Club returns. Remixes by Alonzo, Deroboter, Hellacopta."
     },
