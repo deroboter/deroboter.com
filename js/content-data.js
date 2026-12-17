@@ -112,6 +112,72 @@ window.SITE_CONTENT = {
       "type": "ECC Album (2025)",
       "link_url": "https://schematicmusiccompany.bandcamp.com/album/pure-tropical-illuminati",
       "description": "Everglades Computer Club returns. Remixes by Alonzo, Deroboter, Hellacopta."
+    },
+    {
+      "title": "Deroboter, Hellacopta - San Diami",
+      "type": "Compilation · EMP Radio (2025)",
+      "link_url": "https://empradio.bandcamp.com/track/san-diami",
+      "description": "From BIM! Vol 3 on EMP Radio."
+    },
+    {
+      "title": "Deroboter - Cid",
+      "type": "Compilation · Omnidisc (2022)",
+      "link_url": "https://omnidisc.bandcamp.com/track/deroboter-cid",
+      "description": "From Homecore! Miami All-Stars (OMD305) on Omnidisc."
+    },
+    {
+      "title": "Svizhyy",
+      "type": "Compilation · poly305 (2022)",
+      "link_url": "https://poly305.bandcamp.com/track/svizhyy",
+      "description": "From Homestate, a Ukraine relief compilation on poly305."
+    },
+    {
+      "title": "Losses Undefined",
+      "type": "Compilation · poly305 (2021)",
+      "link_url": "https://poly305.bandcamp.com/track/losses-undefined",
+      "description": "From Strawberrymilk, a various artists compilation on poly305."
+    },
+    {
+      "title": "Orbit",
+      "type": "Compilation · EMP Radio (2016)",
+      "link_url": "https://empradio.bandcamp.com/track/orbit",
+      "description": "From EMP005: House/Techno Compilation on EMP Radio."
+    },
+    {
+      "title": "Sohn Jamal - Redundancy Cycle (Deroboter Remix)",
+      "type": "Remix · Schematic (2024)",
+      "link_url": "https://schematicmusiccompany.bandcamp.com/track/redundancy-cycle-deroboter-remix",
+      "description": "Deroboter remix from Scroo Amethyst Deluxe on Schematic Music Company."
+    },
+    {
+      "title": "Cellmod - Drunk Robots Win Wars (Deroboter Remix)",
+      "type": "Remix (2022)",
+      "link_url": "https://cellmod.bandcamp.com/track/cellmod-drunk-robots-win-wars-deroboter-remix",
+      "description": "Deroboter remix from Humans Reprogrammed (Remix Album) on Cellmod's Bandcamp."
+    },
+    {
+      "title": "Doris Dana - Sentimental Interference (Deroboter Remix)",
+      "type": "Remix · impresión (2022)",
+      "link_url": "https://impresion.bandcamp.com/track/sentimental-interference-deroboter-remix",
+      "description": "Deroboter remix from Doris Dana Remixes on impresión."
+    },
+    {
+      "title": "Antennasia - Spiral Sequence (Deroboter Remix)",
+      "type": "Remix · Motech Records (2014)",
+      "link_url": "https://www.youtube.com/watch?v=wNm-5fGP1bk",
+      "description": "Deroboter remix from Dragonfly Remixes on Motech Records."
+    },
+    {
+      "title": "Life As Sleep - R&J (feat. Deroboter)",
+      "type": "Feature (2021)",
+      "link_url": "https://music.apple.com/us/album/r-j-feat-deroboter/1584516884",
+      "description": "Deroboter featured on \"R&J\" from Life As Sleep's Tan Trick Pony."
+    },
+    {
+      "title": "Danny Daze - Drowning (feat. Deroboter)",
+      "type": "Feature (2015)",
+      "link_url": "https://music.apple.com/us/album/drowning-feat-deroboter/1811017734",
+      "description": "Deroboter featured on \"Drowning\" from Danny Daze's Four EP."
     }
   ],
 
@@ -121,6 +187,12 @@ window.SITE_CONTENT = {
       "type": "Radio · Jolt Radio (2025)",
       "link_url": "https://www.youtube.com/watch?v=9JbB4ZroSDQ",
       "description": "Jolt Radio set from Miami, recorded November 24, 2025. Uploaded December 5, 2025."
+    },
+    {
+      "title": "Deroboter on November 29, 2024 at The Midnight, Gainesville, FL",
+      "type": "Live Set (2024)",
+      "link_url": "https://www.youtube.com/watch?v=JbwmGGld9KA",
+      "description": "Live video from The Midnight Underground in Gainesville, FL. Uploaded April 15, 2025."
     },
     {
       "title": "Deroboter | MCR DJ Set (7/1/23) | Season 2",
