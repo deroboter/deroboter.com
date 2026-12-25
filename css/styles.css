@@ -74,6 +74,7 @@ body.terminal .terminal-exit:focus-visible,body.terminal .terminal-screen a:focu
   .window-footer{height:44px}
   .window-footer button{display:none}
   .window-footer .grow-box{display:none}
+  .window[data-window="home"] .window-footer{display:none}
   .terminal-header span{display:none}
   .terminal-form input{font-size:16px}
 }
